@@ -1,0 +1,142 @@
+[
+    {
+        "id": 1,
+        "title": "ASUS ROG Strix G16",
+        "price": 1499,
+        "image": "https://i.pinimg.com/736x/91/7c/06/917c0622de38e7c3b46a606048f45b83.jpg",
+        "description": "Powerful gaming laptop with RTX graphics and high refresh rate display."
+    },
+    {
+        "id": 2,
+        "title": "Acer Predator Helios 16",
+        "price": 1699,
+        "image": "https://i.pinimg.com/736x/76/86/f3/7686f3149caa39335864a0567f09df49.jpg",
+        "description": "Premium gaming laptop designed for competitive gamers."
+    },
+    {
+        "id": 3,
+        "title": "MSI Raider GE78 HX",
+        "price": 2299,
+        "image": "https://i.pinimg.com/736x/81/ab/aa/81abaa078883d9993767f1c28182846f.jpg",
+        "description": "High-end gaming machine with exceptional performance."
+    },
+    {
+        "id": 4,
+        "title": "Lenovo Legion Pro 7i",
+        "price": 1999,
+        "image": "https://i.pinimg.com/736x/47/f4/1e/47f41e0d81d716bb4d2aff9be3284348.jpg",
+        "description": "Gaming laptop with powerful cooling and fast processing."
+    },
+    {
+        "id": 5,
+        "title": "Alienware m18 R2",
+        "price": 2499,
+        "image": "https://i.pinimg.com/736x/58/bb/20/58bb2063537a6914a89a993d016c8956.jpg",
+        "description": "Large-screen gaming laptop built for enthusiasts."
+    },
+    {
+        "id": 6,
+        "title": "iPhone 16 Pro Max",
+        "price": 1199,
+        "image": "https://i.pinimg.com/736x/b7/21/b1/b721b1b7ff6592000d34501844b822fb.jpg",
+        "description": "Flagship smartphone with advanced camera system."
+    },
+    {
+        "id": 7,
+        "title": "Samsung Galaxy S25 Ultra",
+        "price": 1299,
+        "image": "https://i.pinimg.com/736x/98/4f/52/984f520b9c9031f6c96c5444d0cf5867.jpg",
+        "description": "Premium Android phone with powerful AI features."
+    },
+    {
+        "id": 8,
+        "title": "Google Pixel 10 Pro",
+        "price": 999,
+        "image": "https://i.pinimg.com/736x/e1/c9/8d/e1c98dac3103e360a74374c1d31253bb.jpg",
+        "description": "Smartphone known for excellent photography and software."
+    },
+    {
+        "id": 9,
+        "title": "OnePlus 14",
+        "price": 899,
+        "image": "https://i.pinimg.com/736x/40/1b/8e/401b8ecc6c3dec00074a462026042d77.jpg",
+        "description": "Fast and smooth smartphone with premium design."
+    },
+    {
+        "id": 10,
+        "title": "Xiaomi 17 Pro",
+        "price": 799,
+        "image": "https://i.pinimg.com/736x/bb/34/e0/bb34e0f2a1d76f5fb79bedb29061ba87.jpg",
+        "description": "Feature-packed smartphone at a competitive price."
+    },
+    {
+        "id": 11,
+        "title": "Sony WF-1000XM5",
+        "price": 299,
+        "image": "https://i.pinimg.com/736x/04/d0/d3/04d0d323ca408fd3f1987e7bad911719.jpg",
+        "description": "Wireless earphones with industry-leading noise cancellation."
+    },
+    {
+        "id": 12,
+        "title": "Bose QuietComfort Ultra Earbuds",
+        "price": 299,
+        "image": "https://i.pinimg.com/736x/a4/c5/28/a4c528085ea8c8d7b184e9c4d83c3de7.jpg",
+        "description": "Comfortable earbuds with immersive sound quality."
+    },
+    {
+        "id": 13,
+        "title": "Samsung Galaxy Buds3 Pro",
+        "price": 249,
+        "image": "https://i.pinimg.com/736x/ae/84/b4/ae84b4e0a1d874b896e239b47c480ff3.jpg",
+        "description": "Premium earbuds optimized for Samsung devices."
+    },
+    {
+        "id": 14,
+        "title": "JBL Live Beam 3",
+        "price": 199,
+        "image": "https://i.pinimg.com/736x/7d/a0/83/7da08368875362546693cc0efa2fe370.jpg",
+        "description": "Wireless earbuds with deep bass and long battery life."
+    },
+    {
+        "id": 15,
+        "title": "Beats Studio Buds+",
+        "price": 169,
+        "image": "https://i.pinimg.com/736x/8c/b8/63/8cb86311c7c3c9f22c75dd7437416440.jpg",
+        "description": "Stylish earbuds with balanced sound and ANC."
+    },
+    {
+        "id": 16,
+        "title": "Apple AirPods Pro 2",
+        "price": 249,
+        "image": "https://i.pinimg.com/736x/a6/a9/ea/a6a9ead80098da592ef4eda56f8acd6f.jpg",
+        "description": "Premium AirPods with Active Noise Cancellation."
+    },
+    {
+        "id": 17,
+        "title": "Apple AirPods 4",
+        "price": 179,
+        "image": "https://i.pinimg.com/736x/12/c2/98/12c29867235665feb0a23a5d08446a33.jpg",
+        "description": "Comfortable wireless earbuds for everyday use."
+    },
+    {
+        "id": 18,
+        "title": "Nothing Ear",
+        "price": 149,
+        "image": "https://i.pinimg.com/1200x/75/f8/20/75f8202b5d11a18f3ee3881b9e441f10.jpg",
+        "description": "Transparent design with excellent audio quality."
+    },
+    {
+        "id": 19,
+        "title": "Anker Soundcore Liberty 4 Pro",
+        "price": 129,
+        "image": "https://i.pinimg.com/736x/c1/61/e2/c161e2565fd90378bcd52d4e993ed500.jpg",
+        "description": "Affordable earbuds packed with premium features."
+    },
+    {
+        "id": 20,
+        "title": "Sennheiser Momentum True Wireless 4",
+        "price": 299,
+        "image": "https://i.pinimg.com/736x/fc/6c/54/fc6c54e35350e4c5424b2153c2d02316.jpg",
+        "description": "Audiophile-grade earbuds with rich and detailed sound."
+    }
+]
